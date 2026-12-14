@@ -2,10 +2,10 @@ class PlayerCar {
   PVector position;
   PVector velocity;
   PVector acceleration;
-  float carWidth = 50;
-  float carHeight = 50;
-  float maxSpeed = 6;
-  float moveForce = 0.5;
+  float carWidth=50;
+  float carHeight=50;
+  float maxSpeed=6;
+  float moveForce=0.5;
 
   PlayerCar() {
     position = new PVector(200, 350);
@@ -37,8 +37,8 @@ class PlayerCar {
     float halfRange = roadWidthAt(frontY) / 2 - carWidth / 2 - 6;
     float minX = roadCenterX - halfRange;
     float maxX = roadCenterX + halfRange;
-    if (position.x < minX||position.x>maxX) {
-      position.x =constrain(position.x,minX,maxX);
+    if (position.x < minX || position.x > maxX) {
+      position.x = constrain(position.x, minX, maxX);
       velocity.x = 0;
     }
   }
