@@ -14,7 +14,7 @@ void setup() {
   size(400, 400);
   frameRate(60);
   //Create evenly spaced road markings.
-  for (int i= 0; i <roadLines.length; i++) {
+  for (int i= 0; i < roadLines.length; i++) {
     float startDepth = float(i) / roadLines.length;
     roadLines[i] = new RoadLine(startDepth);
   }
@@ -34,7 +34,7 @@ void draw() {
     updateObstacles();
   }
   //Display every road marking.
-  for (int i =0; i<roadLines.length;i++) {
+  for (int i =0; i<roadLines.length; i++) {
     roadLines[i].display();
   }
   // Older obstacles are closer, so draw them after distant ones.
